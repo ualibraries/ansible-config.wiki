@@ -112,7 +112,7 @@ Merge feature back to master:
 
 Clean up now-merged feature branch:
 
-    % git push -d origin feature/req_000
+    % git push -d origin feature/mikes_new_thing
     % git checkout master
-    % git branch -D feature/req_000
+    % git branch -D feature/mikes_new_thing
     % git pull
