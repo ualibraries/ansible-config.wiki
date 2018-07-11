@@ -2,8 +2,10 @@
 
 You will need:
 
-* A work-related Github account with an SSH key registered, with access to the ualibraries/ansible-config repository.
-* A command-line installation of a recent version of Git.
+*   A work-related Github account with an SSH key registered, with access to the
+    ualibraries/ansible-config repository.
+
+*   A command-line installation of a recent version of Git.
 
 ## Process
 
@@ -12,24 +14,22 @@ You will need:
 Clone origin repository to create local repository:
 
     % git clone git@github.com:ualibraries/ansible-config.git ual-ansible-config
-    [ ... ]
-
     % cd ual-ansible-config
-    % git status
-    On branch master
-    Your branch is up-to-date with 'origin/master'.
-    nothing to commit, working tree clean
+
+        % git status
+        On branch master
+        Your branch is up-to-date with 'origin/master'.
+        nothing to commit, working tree clean
 
 ### Branch
 
 Branch from master to create local feature branch:
 
     % git checkout -b feature/mikes_new_thing
-    Switched to a new branch 'feature/mikes_new_thing'
 
-    % git status
-    On branch feature/mikes_new_thing
-    nothing to commit, working tree clean
+        % git status
+        On branch feature/mikes_new_thing
+        nothing to commit, working tree clean
 
 ### Code
 
