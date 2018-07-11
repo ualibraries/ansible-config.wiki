@@ -90,7 +90,8 @@ Rebase completed feature branch on master as single commit:
           into it. Then change the commit message to a one line summary,
           followed by a blank line, followed by a more complete summary
           of the changes made, e.g. a proper commit message describing
-          the total activity on the feature branch. ]
+          the total activity on the feature branch. See older commits on
+          the master branch for an example of what this should look like. ]
 
     % git commit --amend --no-edit --date=now
 
