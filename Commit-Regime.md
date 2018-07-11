@@ -11,11 +11,10 @@ You will need:
 
 Clone origin repository to create local repository:
 
-    **% git clone git@github.com:ualibraries/ansible-config.git ual-ansible-config**
+    % git clone git@github.com:ualibraries/ansible-config.git ual-ansible-config
     [ ... ]
 
     % cd ual-ansible-config
-
     % git status
     On branch master
     Your branch is up-to-date with 'origin/master'.
@@ -34,37 +33,85 @@ Branch from master to create local feature branch:
 
 ### Code
 
-Code and test against local feature branch:
+Code against local feature branch:
 
     % vi README.md
 
-Commit frequently to local feature branch:
+Commit to local feature branch:
 
     % git add README.md
     % git commit -m '... adjusted readme file content.'
-    [feature/mikes_new_thing d0065b7] ... adjusted readme file content.
-    1 file changed, 5 insertions(+), 2 deletions(-)
 
-% touch project.clj
-% mkdir src test
-% touch src/.empty test/.empty
-% git add project.clj src tst
-% git commit -m '... stubbed out very basic Clojure project structure.'
-[feature/req_000 26f5805] ... stubbed out very basic Clojure project structure.
- 2 files changed, 0 insertions(+), 0 deletions(-)
- create mode 100644 src/.empty
- create mode 100644 test/.empty
+Repeat with frequent small commits:
+
+    % mkdir -p roles/newservice/files \
+               roles/newservice/tasks \
+               roles/newservice/handlers \
+               roles/newservice/templates
+    % touch roles/newservice/files/.empty \
+            roles/newservice/tasks/.empty \
+            roles/newservice/handlers/.empty \
+            roles/newservice/templates/.empty
+    % git add roles/newservice/*
+    % git commit -m '... stubbed out role structure for newservice role.'
+
+Differentiate branch micro-commits from merge commits on master branch:
 
     % git log --oneline --no-decorate
-    26f5805 ... stubbed out very basic Clojure project structure.
+    26f5805 ... stubbed out role structure for newservice role.
     d0065b7 ... adjusted readme file content.
     1687a32 Initial commit
 
-
 ### Publish
+
+Push feature branch to origin repository:
+
+    % git push -u origin feature/mikes_new_thing
+
+Create pull request on master for feature branch:
+
+*   On Github site, select feature branch, then click "New Pull Request".
+*   Verify that "base:" is set to "master", and "compare:" is set to the feature branch.
+*   Add a comment, then click "Create pull request".
 
 ### Review
 
+*   Other staff may leave comments on commits or files using Github's pull request/review functions.
+*   Use these comments to adjust your code and push new branch commits until everyone is satisfied.
+
 ### Rebase
 
+Rebase completed feature branch on master as single commit:
+
+    % git pull origin master
+    % git rebase -i master
+
+        [ Pick the first (oldest) commit and squash all the other commits
+          into it. Then change the commit message to a one line summary,
+          followed by a blank line, followed by a more complete summary
+          of the changes made, e.g. a proper commit message describing
+          the total activity on the feature branch. ]
+
+    % git commit --amend --no-edit --date=now
+
+Push rebased feature branch to origin:
+
+    % git push origin feature/mikes_new_thing --force-with-lease
+
 ### Merge
+
+Merge feature back to master:
+
+*   In Github, at the bottom of the pull request, you should see
+    "This branch has no conflicts with the base branch".
+*   Select the dropdown arrow and pick "Squash and merge".
+*   Review the comment headline and descriptive text one last time, and then
+    select "Confirm squash and merge".
+*   Verify that the new commit is now showing in the master branch.
+
+Clean up now-merged feature branch:
+
+    % git push -d origin feature/req_000
+    % git checkout master
+    % git branch -D feature/req_000
+    % git pull
