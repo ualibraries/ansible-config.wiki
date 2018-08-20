@@ -8,7 +8,7 @@ The standard process to advance the baseline is as follows:
 * Create new virtual machines from the templates, dropping the sequential identifier, e.g. create "centos7-baseline" from "centos7-baseline-3", and "ubuntu16-baseline" from "ubuntu16-baseline-3".
 * Apply the updated version of the "_common" role to the newly-created baseline virtual machines to bring them up to date, using "ansible-playbook", e.g.
 
-    % ansible-playbook site_baseline.yml --ask-vault-pass --inventory _support --limit baseline
+        % ansible-playbook site_baseline.yml --ask-vault-pass --inventory _support --limit baseline
 
 * Once the "_common" role has been applied successfully, halt the baseline virtual machines.
 * Rename the halted virtual machines to include the next-sequential identifier, e.g. if you started from "centos7-baseline-3", rename the new VM to "centos7-baseline-4".
