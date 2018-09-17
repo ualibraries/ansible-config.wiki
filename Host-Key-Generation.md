@@ -15,6 +15,6 @@ Here's a quick script that can be used to generate the host keyset for a Unix ho
 
 Adjust the parameters at the top of the script to fit your OpenSSH installation.
 
-Host keys should wind up in the host variables files in the Ansible configuration, with private key values on the vaulted side; look at existing host variables file examples to follow.
+Host keys should wind up in the host variables files in the Ansible configuration, with private key values on the vaulted side; look at existing host variables files for examples to follow.
 
 For now, we're not storing host keys in the campus Stache instance: the values set in the Ansible configuration files are the canon values.
