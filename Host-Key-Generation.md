@@ -3,7 +3,6 @@ Here's a quick script that can be used to generate the host keyset for a Unix ho
     #!/bin/bash
     
     KEYGEN=/usr/bin/ssh-keygen
-    CHMOD=/bin/chmod
     OUTDIR=.
 
     for t in dsa rsa ecdsa ed25519
