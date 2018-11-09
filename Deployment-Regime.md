@@ -1,6 +1,6 @@
 # Advancing the Baseline
 
-For each of our target deployment OSs (Centos 7, Ubuntu 16, etc.) we maintain a set of versioned "baseline" virtual machine templates in vSphere, named sequentially: "centos7-baseline-0", "centos7-baseline-1", "centos7-baseline-2", etc. These baselines represent application of the "_common" role to an otherwise vanilla host. Over time, we will "advance the baseline", e.g. we will add additional configuration management directives to the "_common" role as we drive out standard security practices, common software deployments, etc.
+For each of our target deployment platforms (Centos 7, Ubuntu 16, etc.) we maintain a set of versioned "baseline" virtual machine templates in vSphere, with date-based names of the form "centos7-baseline-2018-1105-1", i.e. "the first version of the CentOS 7 baseline as of 11/5/2018." These baselines represent application of the "_common" role to an otherwise vanilla host. Over time, we will "advance the baseline", e.g. we will add additional configuration management directives to the "_common" role as we drive out standard security practices, common software deployments, etc.
 
 The standard process to advance the baseline is as follows:
 
