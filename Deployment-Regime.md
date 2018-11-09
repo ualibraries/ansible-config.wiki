@@ -8,7 +8,9 @@ The standard process to advance the baseline is as follows:
 * Create new virtual machines from the templates, dropping the sequential identifier, e.g. create "centos7-baseline" from "centos7-baseline-2018-1101-1", and "ubuntu16-baseline" from "ubuntu16-baseline-2018-1101-1".
 * Apply the updated version of the "_<role>" roles to the newly-created baseline virtual machines to bring them up to date, using "ansible-playbook", e.g.
 
-        % ansible-playbook site_baseline.yml --ask-vault-pass --inventory _support --limit baseline
+        % ansible-playbook site_baseline.yml --ask-vault-pass \
+                                             --inventory _support \
+                                             --limit baseline
 
 * Once the updated roles has been applied successfully, halt the baseline virtual machines using "shutdown -h now" or something similar.
 * Use the "Clone to Template" action in vCenter to clone the halted baseline VMs to virtual machine templates. Name them accordingly, adding the date specifiers, e.g. "centos7-baseline-2018-1105-1" etc.
