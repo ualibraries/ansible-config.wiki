@@ -1,12 +1,23 @@
 # Platform names and identifiers.
 
-| centos6  | CentOS Linux 6.x         |
-| centos7  | CentOS Linux 7.x         |
-| ubuntu16 | Ubuntu Linux 16.04.x LTS |
-| ubuntu18 | Ubuntu Linux 18.04.x LTS |
+| Identifier | Name                     |
+| ---------- | ------------------------ |
+| centos6    | CentOS Linux 6.x         |
+| centos7    | CentOS Linux 7.x         |
+| ubuntu16   | Ubuntu Linux 16.04.x LTS |
+| ubuntu18   | Ubuntu Linux 18.04.x LTS |
 
 # Service names and identifiers.
 
-| openaz  | Open Arizona               |
-| splunkf | Splunk Universal Forwarder |
+| Identifier | Name                       |
+| ---------- | -------------------------- |
+| openaz     | Open Arizona               |
+| splunkf    | Splunk Universal Forwarder |
 
+# Environment names and specifiers.
+
+| Specifier | Name                   |
+| --------- | ---------------------- |
+| -tst      | testing environment    |
+| -stg      | staging environment    |
+| -prd      | production environment |
