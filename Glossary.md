@@ -4,4 +4,4 @@
 
 <a name="identifier">**Identifier**</a> ("**id**", "**tag**", "**slug**", "**keyword**"): A simple short string used to identify a particular object or concept, e.g. "centos7", "splunkf". Identifiers stand on their own, as opposed to [specifiers](#specifier), which are always applied in the context of a particular identifier.
 
-<a name="specifier">**Specifier**</a>: A simple short string applied to an [identifier](#identifier), usually by hyphenation, that modifies or expands the meaning of the identifier, e.g. "-baseline" applied to "centos7" producing "centos7-baseline".
+<a name="specifier">**Specifier**</a>: A simple short string applied to an [identifier](#identifier), usually by hyphenation, that modifies or expands the meaning of the identifier, e.g. "-baseline" applied to "centos7" producing "centos7-baseline". Specifiers can be stacked as needed, e.g. adding the dated version specified "-2018-1101-5" to create "centos7-baseline-2018-1101-5".
