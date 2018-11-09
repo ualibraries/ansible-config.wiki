@@ -1,6 +1,6 @@
 # Platform names and identifiers.
 
-| Identifier | Name                     |
+| Identifier | Platform                 |
 | ---------- | ------------------------ |
 | centos5    | CentOS Linux 5.x         |
 | centos6    | CentOS Linux 6.x         |
@@ -11,14 +11,14 @@
 
 # Service names and identifiers.
 
-| Identifier | Name                       |
+| Identifier | Service                    |
 | ---------- | -------------------------- |
 | openaz     | Open Arizona               |
 | splunkf    | Splunk Universal Forwarder |
 
 # Environment names and specifiers.
 
-| Specifier | Name                   |
+| Specifier | Environment            |
 | --------- | ---------------------- |
 | -tst      | testing environment    |
 | -stg      | staging environment    |
